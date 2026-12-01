@@ -32,6 +32,7 @@ This script can also perform the following useful actions:
     - Update Windows Defender definitions
     - Reset Windows Defender definitions
     - Return which components of Windows Defender are enabled and which are not
+    - Return detailed Windows Defender signature information
     - Test if Windows Defender is disabled in the Registry
     - Enable Windows Defender in the Registry by creating or setting the applicable Windows Defender registry keys
     - Enable Windows Defender if it is disabled
@@ -50,7 +51,7 @@ This script can also perform the following useful actions:
     - Download (via share transfer) and install Vipre
     - Test for Vipre version 12.0 (buggy version)
     - Test for (Vipre-incompatible) ARM processors
-    - Check if defs are curently updating and let you know when they're finished updating
+    - Check if defs are currently updating and let you know when they're finished updating
     - Check if the Vipre agent is shut down and, if it isn't, let you know once it's shutdown (to be used for ex. when an agent shutdown command is initiated from the Vipre portal)
     - Install Vipre (via share transfer)
     - Uninstall Vipre (using the Vipre Removal Tool)
@@ -71,6 +72,8 @@ This script can also perform the following useful actions:
 - **Webroot**
     - Uninstall Webroot by installing an msi on top of the existing installation and then uninstall using the same msi right after
     - Uninstall Webroot by downloading and running the CleanWDF tool
+- **Datto EDR**
+    - Uninstall Datto EDR
 - **HP Wolf**
     - Uninstall HP Wolf security products in a specific order
 - **Unregister AV**
